@@ -1,0 +1,33 @@
+title: Suspicious Encoded PowerShell Execution via Office Process
+id: 8f3a9c12-4b71-4e29-9a10-5c8d2e1f4b90
+status: experimental
+description: Detects encoded PowerShell commands spawned by Microsoft Office applications, a common initial access technique observed in Trend Vision One and Apex One endpoint telemetry.
+author: Gaurav Sewak
+date: 2026/12/18
+references:
+    - https://mitre.org
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_parent:
+        ParentImage|endswith:
+            - '\winword.exe'
+            - '\excel.exe'
+            - '\powerpnt.exe'
+            - '\outlook.exe'
+    selection_child:
+        Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+        CommandLine|contains:
+            - ' -enc '
+            - ' -encodedcommand '
+            - ' -e '
+    condition: selection_parent and selection_child
+falsepositives:
+    - Legitimate administrative macros (filter by known service accounts)
+level: high
+tags:
+    - attack.execution
+    - attack.t1059.001
