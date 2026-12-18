@@ -7,7 +7,6 @@ Welcome to my cybersecurity portfolio. I am a Security Operations & Threat Hunti
 * **Endpoint & Workload Security:** Trend Micro Apex One (EDR), Deep Security Manager (DSM)
 * **Email, Network & Sandbox:** Trend Micro Deep Discovery Email Inspector (DDEI), Deep Discovery Inspector (DDI), Deep Discovery Analyzer (DDAN)
 * **Detection & Scripting:** Sigma Rules (YAML), MITRE ATT&CK Mapping, Python (IOC Enrichment)
-* 
 
 ---
 
