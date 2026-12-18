@@ -3,10 +3,11 @@
 Welcome to my cybersecurity portfolio. I am a Security Operations & Threat Hunting Analyst specializing in cross-layer telemetry analysis, custom detection logic (Sigma), and SOC triage automation across endpoint, network, sandbox, and server workloads.
 
 ## Core Security Stack
-* **XDR & EDR:** Trend Micro Vision One, Apex One
-* **Network & Sandbox:** Trend Micro Deep Discovery Inspector (DDI), Deep Discovery Analyzer (DDAN)
-* **Workload Security:** Trend Micro Deep Security Manager (DSM)
+* **XDR & Central Management:** Trend Micro Vision One, Apex Central
+* **Endpoint & Workload Security:** Trend Micro Apex One (EDR), Deep Security Manager (DSM)
+* **Email, Network & Sandbox:** Trend Micro Deep Discovery Email Inspector (DDEI), Deep Discovery Inspector (DDI), Deep Discovery Analyzer (DDAN)
 * **Detection & Scripting:** Sigma Rules (YAML), MITRE ATT&CK Mapping, Python (IOC Enrichment)
+* 
 
 ---
 
